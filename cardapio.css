@@ -1,0 +1,63 @@
+header {  
+    /* imagem de fundo cabeçalho */
+  background-image: url('cozy-autumn-background-coffee-plaid-maple-leaves-composition-cup-cappuccino-knited-red-yellow-wooden-top-view-copy-404132730.webp');
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  color: rgb(245, 245, 245);   
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 2rem;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.6);
+  position: relative;
+}
+
+.cor {
+  color: rgb(255, 255, 255);
+
+}
+
+/* Estilo de pagina */
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+
+             background: linear-gradient(to right, #aa784a, #c7a777);
+}
+        
+
+        /* Caixa de itens do cardapio */
+        .item-box {
+            border: 2px solid #ccc;      
+            padding: 10px;               
+            margin: 10px;                
+            width: 250px;                
+            background: #fff;            
+            border-radius: 10px;     
+        }
+
+        /* Imagem dos itens do cardápio */
+        .item-img {
+            width: 100%;                 
+            border-radius: 10px;     
+        }
+
+        /* Nome do item */
+        .item-nome {
+            font-size: 20px;
+            font-weight: bold;
+            color: #f7f5f5;              
+        }
+
+        /* Preço dos itens */
+        .preco {
+            color: #ffffff;              
+            font-weight: bold;
+        }
+
+        /* Espaço onde ficam todos os itens */
+        .cardapio {
+            display: flex;              
+            flex-wrap: wrap;             
+        }
